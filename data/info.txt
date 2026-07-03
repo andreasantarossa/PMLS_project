@@ -1,0 +1,20 @@
+Nel file .mat trovi:
+
+SC_all_subj = una struct con
+
+    SUBJ_ID = ID soggetto
+    SC = matrice 210 x 210. Ogni valore rappresenta il numero di bundle tra le due parcelle. 
+
+Le prime 200 parcelle =  Schaefer_200Parcels_17Networks
+Le ultime 10 parcelle = sottocorticali ordinati come riportato in labels
+
+    SC_norm = matrice 210 x 210. Sono le SC divise per il numero totali di tratti (per confronto tra soggetti)
+
+  Info = per ricordare l’atlante
+
+Nell’excel = le info age e altro dei soggetti. Attenzione, qui ci sono dei soggetti in più che non sono stati analizzati per problemi dei dati
+
+
+
+
+
